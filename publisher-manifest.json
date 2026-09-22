@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "5bf348f78093a067ad9b1433",
+  "owner": "qcmxgvja",
+  "repo": "page-f68cf438e5ef5827e1ff6f6a",
+  "title": "StartSocks",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "f68cf438e5ef5827e1ff6f6a",
+      "a": "StartSocks",
+      "b": "稳定全球clash加速器",
+      "entity": "StartSocks",
+      "brand": "StartSocks",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "4514f28c3adb4380e61c62232441ccbd8ce557c10f4ec9dab215a7656ff54493",
+      "content": {
+        "primary_entity": "StartSocks",
+        "keyword1": "StartSocks",
+        "keyword2": "稳定全球clash加速器",
+        "content": {
+          "AI_CLIENTS_INTRO": "按设备系统选择 Clash 客户端：Windows、macOS、Android、iOS 与路由器系统各有适配版本，下载前核对设备型号与系统版本。",
+          "AI_CLIENTS_TITLE": "按设备选择客户端",
+          "AI_CLOSING_TEXT": "根据设备数量与流量习惯选定套餐，导入订阅后即可在对应客户端使用。",
+          "AI_CLOSING_TITLE": "选好套餐，配置订阅",
+          "AI_DESCRIPTION": "，提供基础版、旗舰版与团队版三档套餐，覆盖 3 台到 20 台设备在线需求。基础版每月 100GB 流量适合日常浏览，旗舰版每月 300GB 与 IPLC 专线面向流媒体和游戏场景，团队版每月 1000GB 与 VIP 高带宽节点适合多人协作。按年付可节省两个月费用，订阅支持 Clash 客户端导入，按设备系统选择对应版本即可开始使用。",
+          "AI_FEATURES_INTRO": "从流量、设备数和订阅周期三个角度对比三档套餐，找到匹配日常使用强度的方案。",
+          "AI_FEATURES_TITLE": "套餐选择要点",
+          "AI_FEATURE_TEXT_1": "基础版每月 100GB 适合手机与电脑轻度使用；旗舰版 300GB 覆盖流媒体与游戏；团队版 1000GB 满足多人共享。",
+          "AI_FEATURE_TEXT_2": "基础版支持 3 台设备，旗舰版 5 台，团队版 20 台，按家庭成员或团队成员数量选择对应档位。",
+          "AI_FEATURE_TEXT_3": "三档套餐均提供按年付选项，年付价格为月付的十个月，长期使用可降低月均成本。",
+          "AI_FEATURE_TITLE_1": "流量分档",
+          "AI_FEATURE_TITLE_2": "设备数量",
+          "AI_FEATURE_TITLE_3": "订阅周期",
+          "AI_GUIDE_INTRO": "从确认需求到完成订阅配置，三步完成 StartSocks 使用准备。",
+          "AI_GUIDE_TITLE": "使用步骤",
+          "AI_HERO_INTRO": "StartSocks 提供稳定全球网络加速服务，套餐覆盖不同流量与设备需求。基础版适合个人日常浏览，旗舰版针对流媒体与游戏优化，团队版可满足多人多设备共享。按年付更划算，订阅可导入 Clash 客户端使用。",
+          "AI_HERO_SUBTITLE": "多档套餐，按需选择",
+          "AI_HIGHLIGHT_1": "三档套餐可选",
+          "AI_HIGHLIGHT_2": "支持 Clash 客户端",
+          "AI_HIGHLIGHT_3": "按年付更划算",
+          "AI_PLANS_INTRO": "基础版每月 100GB、3 台设备；旗舰版每月 300GB、5 台设备并含 IPLC 专线；团队版每月 1000GB、20 台设备。按年付分别仅需 ¥150、¥350、¥850。",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_STEP_TEXT_1": "根据日常流量、同时在线设备数量与预算选择基础版、旗舰版或团队版，长期使用优先考虑年付。",
+          "AI_STEP_TEXT_2": "确认设备系统与客户端适配要求，Windows、macOS、Android、iOS 及路由器系统对应不同的 Clash 版本。",
+          "AI_STEP_TEXT_3": "获取订阅链接后，在所选 Clash 客户端中导入配置，按客户端文档完成节点选择与连接设置。",
+          "AI_STEP_TITLE_1": "选择套餐",
+          "AI_STEP_TITLE_2": "查看适配要求",
+          "AI_STEP_TITLE_3": "配置订阅",
+          "AI_VISUAL_TITLE": "StartSocks 套餐方案",
+          "AI_FAQ_ANSWER_1": "基础版适合单人轻度使用，每月 100GB 流量与 3 台设备在线；常看高清流媒体或多设备切换，可考虑旗舰版 300GB 与 5 台设备。",
+          "AI_FAQ_ANSWER_2": "基础版支持 3 台，旗舰版支持 5 台，团队版支持 20 台同时在线。可在路由器或客户端层面统一管理连接设备数量。",
+          "AI_FAQ_ANSWER_3": "月付与年付均可选择，年付价格约为月付的十个月费用，例如基础版年付 ¥150，旗舰版年付 ¥350，团队版年付 ¥850。",
+          "AI_FAQ_ANSWER_4": "不同系统需使用对应客户端，Windows、macOS、Android、iOS 常见客户端均支持订阅导入。具体安装与配置步骤可参照客户端内置文档完成。",
+          "AI_FAQ_ANSWER_5": "旗舰版含 IPLC 专线游戏加速优化与 7x24 优先工单支持，团队版额外提供 VIP 高带宽节点和企业定制路由，适合对延迟和带宽要求更高的场景。",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_QUESTION_1": "基础版和旗舰版怎么选？",
+          "AI_FAQ_QUESTION_2": "一个订阅可以同时在几台设备上使用？",
+          "AI_FAQ_QUESTION_3": "月付和年付有什么区别？",
+          "AI_FAQ_QUESTION_4": "Windows 和手机客户端如何配置订阅？",
+          "AI_FAQ_QUESTION_5": "旗舰版和团队版在游戏加速上有什么不同？",
+          "AI_FAQ_TITLE": "常见问题"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "orqjhxd.cn",
+    "host": "orqjhxd.cn"
+  },
+  "file_hashes": {
+    "index.html": "cc83b1212eff78a1d6a4e64d74f26b61320958bc79c142de9e99f0bcbf7dcd87",
+    "sitemap.xml": "861d81a9a07c275c7c4fe9f9707860f7d528a2400b803d24c51a348f113ab2ee",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "5aee9d29a17ee813e15072be62ed497dfd36efca547813856534d0dc7b5a5ef4",
+    "robots.txt": "fc3197c03eaa44ab386c758803920479abf824303caadde52d52756fdff7cae6",
+    "a2ebb0ed726b84ab27e4dad226fec4a1.txt": "f81c0bd92346773902ad20ce7cd861c12ef26817a49dec4bc044ef655343ffe6"
+  },
+  "revision": "e79773418b64656472f112241c2ef15406feefb5ab7a696094c91e08438505f3"
+}

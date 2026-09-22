@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://orqjhxd.cn/sitemap.xml
